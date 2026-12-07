@@ -6,6 +6,8 @@ Welcome to this repository!
 
 This repository contains the source code and resources for the project. This README provides a starting point for understanding the repository and getting involved.
 
+> Documentation update: this project README is the central place for setup notes, usage guidance, and contribution information.
+
 ## Getting Started
 
 1. Clone the repository.
